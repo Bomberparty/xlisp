@@ -5,3 +5,12 @@
 *.obj
 *.pdb
 *.ilk
+
+# Build directory
+build
+
+# VSCode directory
+.vscode
+
+#IntelliJ directory
+.idea
