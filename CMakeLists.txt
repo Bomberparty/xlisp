@@ -13,6 +13,8 @@ add_subdirectory(ext)
 add_executable(xlisp-repl)
 add_subdirectory(xlisp)
 
+target_link_libraries(xlisp-repl m)
+
 include(CheckIPOSupported)
 check_ipo_supported(RESULT can_link_time_optimize)
 if(can_link_time_optimize)
